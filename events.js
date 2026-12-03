@@ -186,7 +186,7 @@ const events = [
     image: 'images/adi-paramedic.webp',       // תמונה ראשית — אדי הפרמדיק
     gallery: ['images/adi-workshop-2.webp'],
     ticketUrl: 'https://pay.grow.link/OTY5NjI~a5ed4946441ff4bde8ce82d6eb92aeb6-NDI0NTUyNQ',
-    soldOut: false,
+    soldOut: true,
     description: [
       'יש מולך אדם מדמם. יש לך ציוד. עכשיו צריך לדעת לעבוד איתו.',
       '״חמוש בארצנו״ מזמינים אתכם להדרכה ממוקדת בשליטה בדימום מסיבי עם אדי ורשילובסקי, פרמדיק בכיר.',
@@ -232,7 +232,7 @@ const events = [
     image: 'images/dave-stern-ofek.webp', // תמונה ראשית — דייב שטרן ואופק
     gallery: [EVENT_IMG_PLACEHOLDER],         // האקדח הכחול בגלריה
     ticketUrl: 'https://pay.grow.link/OTY5NjI~a6ae8f3b26f38418e0fafeec39d7a7c5-NDMyNjIwMA',
-    soldOut: false,
+    soldOut: true,
     description: [
       'הדרכה משולבת לנשים חמושות בלבד, בהנחיית דייב שטרן ואופק ברנע.',
       'הכניסה להדרכה זו היא לחמושות בלבד — לנשים בעלות רישיון נשק בתוקף.',
